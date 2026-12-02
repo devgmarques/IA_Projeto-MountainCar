@@ -1,0 +1,12 @@
+{
+  "teacher_sha256": "c03e4d8722e631b6bdc9d534c9990841b26f0a04a138db0004db448bc3bff9fd",
+  "seeds": [
+    40000,
+    40099
+  ],
+  "teacher_episodes": 100,
+  "teacher_interactions": 10253,
+  "epochs": 30,
+  "source": "DQN teacher demonstrations",
+  "note": "Acuracia no conjunto de imitacao nao e taxa de sucesso. Melhor PPO so e salvo apos atualizacoes PPO."
+}

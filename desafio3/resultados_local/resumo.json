@@ -1,0 +1,75 @@
+{
+  "aleatorio": {
+    "episodes": 100,
+    "successes": 0,
+    "success_rate": 0.0,
+    "success_ci95": [
+      0.0,
+      0.03699480747600191
+    ],
+    "mean_return": -200.0,
+    "std_return": 0.0,
+    "mean_steps_all": 200.0,
+    "mean_steps_success": null
+  },
+  "dqn": {
+    "episodes": 100,
+    "successes": 100,
+    "success_rate": 1.0,
+    "success_ci95": [
+      0.9630051925239981,
+      0.9999999999999999
+    ],
+    "mean_return": -102.36,
+    "std_return": 5.657782697356363,
+    "mean_steps_all": 102.36,
+    "mean_steps_success": 102.36
+  },
+  "ppo": {
+    "episodes": 100,
+    "successes": 100,
+    "success_rate": 1.0,
+    "success_ci95": [
+      0.9630051925239981,
+      0.9999999999999999
+    ],
+    "mean_return": -98.13,
+    "std_return": 7.805275346348982,
+    "mean_steps_all": 98.13,
+    "mean_steps_success": 98.13
+  },
+  "ppo_zero": {
+    "episodes": 100,
+    "successes": 0,
+    "success_rate": 0.0,
+    "success_ci95": [
+      0.0,
+      0.03699480747600191
+    ],
+    "mean_return": -200.0,
+    "std_return": 0.0,
+    "mean_steps_all": 200.0,
+    "mean_steps_success": null
+  },
+  "paired_difference": {
+    "mean": 4.23,
+    "ci95": [
+      3.48,
+      5.03
+    ],
+    "note": "PPO menos DQN; bootstrap de episódios pareados. Não representa variabilidade entre treinamentos."
+  },
+  "protocol": {
+    "seed_start": 20000,
+    "episodes": 100,
+    "reward": "original -1",
+    "time_limit": 200,
+    "training_updates": false,
+    "ppo_path": "C:\\Users\\gusta\\Downloads\\MountainCar_Desafio3_Completo\\IA_Projeto-MountainCar\\desafio3\\runs\\referencia_ppo",
+    "dqn_path": "C:\\Users\\gusta\\Downloads\\MountainCar_Desafio3_Completo\\IA_Projeto-MountainCar\\desafio2\\runs\\meu_treino",
+    "ppo_zero_sha256": "b9d573d4ee0b70a1d6a4a5d1889ffb1546bb83d3777f8ee6969403c943ce8ea9",
+    "ppo_sha256": "bbf9a0b6e3cffcdfc4dac857c468a142602840484c61ee5e0f720ea1280c7817",
+    "dqn_sha256": "c03e4d8722e631b6bdc9d534c9990841b26f0a04a138db0004db448bc3bff9fd",
+    "limitation": "PPO principal usa imitacao do DQN antes de PPO. PPO do zero separado. Entradas, orçamento e normalizacao diferem. Nao e comparacao independente de algoritmos."
+  }
+}

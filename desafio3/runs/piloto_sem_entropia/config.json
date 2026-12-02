@@ -1,0 +1,33 @@
+{
+  "env": "MountainCar-v0",
+  "steps_requested": 1000000,
+  "seed": 42,
+  "n_envs": 16,
+  "n_steps": 16,
+  "gamma": 0.99,
+  "gae_lambda": 0.98,
+  "clip_range": 0.2,
+  "learning_rate": 0.0003,
+  "batch_size": 64,
+  "n_epochs": 4,
+  "ent_coef": 0.0,
+  "target_kl": 0.03,
+  "features": "Conv1D temporal, 2 canais x 8 instantes, 64 features",
+  "reward_shaping": false,
+  "reward_normalization": true,
+  "observation_normalization": "fixed physical bounds",
+  "evaluation_reward": "original -1",
+  "validation_seeds": [
+    10000,
+    10001,
+    10002,
+    10003,
+    10004,
+    10005,
+    10006,
+    10007,
+    10008,
+    10009
+  ],
+  "eval_every": 10000
+}

@@ -1,0 +1,12 @@
+{
+  "tests": "4 tests passed; see VERIFICACAO.txt",
+  "scripts_syntax": "all parsed",
+  "original_dqn_sha256": "c03e4d8722e631b6bdc9d534c9990841b26f0a04a138db0004db448bc3bff9fd",
+  "ppo_training_python": "3.12.14",
+  "verification_python": "Python 3.12.16",
+  "slides": 7,
+  "video_real_episodes": 3,
+  "windows_gui_tested": false,
+  "github_pushed": false,
+  "note": "PPO reference uses DQN behavior cloning followed by PPO. Pure PPO result and final checkpoint audit are retained."
+}

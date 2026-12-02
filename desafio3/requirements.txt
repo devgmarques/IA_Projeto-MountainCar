@@ -1,0 +1,10 @@
+# Python 3.12. Instale primeiro torch==2.5.1 pelo indice CPU (ver guia).
+torch==2.5.1
+gymnasium[classic-control]==1.2.2
+stable-baselines3==2.7.1
+numpy==2.3.5
+matplotlib==3.10.8
+imageio==2.37.2
+imageio-ffmpeg==0.6.0
+reportlab==4.4.9
+pillow>=10,<14

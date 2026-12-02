@@ -1,0 +1,18 @@
+{
+  "checkpoint": "runs/ppo_do_zero/ultimo_modelo.zip",
+  "sha256": "000b6ba7358c729868fb59adc13c00528b3d5fe25460c9c2110b5192ac2904ce",
+  "note": "Auditoria do ultimo checkpoint apos 1.000.192 passos. Nao utilizado para selecionar modelo ou ajustar hiperparametros.",
+  "summary": {
+    "episodes": 100,
+    "successes": 0,
+    "success_rate": 0.0,
+    "success_ci95": [
+      0.0,
+      0.03699480747600191
+    ],
+    "mean_return": -200.0,
+    "std_return": 0.0,
+    "mean_steps_all": 200.0,
+    "mean_steps_success": null
+  }
+}

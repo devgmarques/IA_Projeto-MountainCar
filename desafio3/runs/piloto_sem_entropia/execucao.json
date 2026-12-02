@@ -1,0 +1,14 @@
+{
+  "elapsed_seconds": 273.805905446,
+  "steps_completed": 1000192,
+  "interrupted": false,
+  "python": "3.12.14",
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "torch": "2.5.1+cpu",
+  "gymnasium": "1.2.2",
+  "stable_baselines3": "2.7.1",
+  "numpy": "2.3.5",
+  "origin": "Executed training in this environment",
+  "feature_parameters": 18128,
+  "parameters": 35028
+}
